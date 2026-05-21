@@ -79,7 +79,7 @@
     "firebase": "^11.1.0",
     "fuse.js": "^7.1.0",
     "idb-keyval": "^6.2.1",
-    "js-cookie": "^3.0.1",
+    "js-cookie": "^3.0.7",
     "lodash": "^4.17.21",
     "next": "patch:next@15.2.4#../../.yarn/patches/next-npm-15.2.4-06a6671f62.patch",
     "papaparse": "^5.3.2",
